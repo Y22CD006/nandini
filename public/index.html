@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roohi Stalls - Authentic Street Food</title>
+    <meta name="description" content="Order delicious Pani Puri, Biryani, and Fast Foods directly from Roohi Stalls. Authentic taste and fast delivery!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Roohi Stalls</div>
+        <div class="cart-icon" id="cart-icon">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Savor the Authentic Taste</h1>
+            <p>From tangy Pani Puri to aromatic Biryani.</p>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <h2>Our Menu</h2>
+            
+            <div class="category">
+                <h3>Pani Puri</h3>
+                <div class="items-grid">
+                    <div class="food-card">
+                        <div class="food-info">
+                            <h4>Classic Pani Puri</h4>
+                            <p class="price">₹50</p>
+                            <p class="desc">Crispy puris with tangy, spicy water and potato filling.</p>
+                        </div>
+                        <button class="add-to-cart" data-id="1" data-name="Classic Pani Puri" data-price="50">Add to Cart</button>
+                    </div>
+                    <div class="food-card">
+                        <div class="food-info">
+                            <h4>Dahi Puri</h4>
+                            <p class="price">₹70</p>
+                            <p class="desc">Filled with sweet yogurt, chutneys, and spices.</p>
+                        </div>
+                        <button class="add-to-cart" data-id="2" data-name="Dahi Puri" data-price="70">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category">
+                <h3>Biryani</h3>
+                <div class="items-grid">
+                    <div class="food-card">
+                        <div class="food-info">
+                            <h4>Chicken Dum Biryani</h4>
+                            <p class="price">₹250</p>
+                            <p class="desc">Authentic Hyderabadi style slow-cooked biryani.</p>
+                        </div>
+                        <button class="add-to-cart" data-id="3" data-name="Chicken Dum Biryani" data-price="250">Add to Cart</button>
+                    </div>
+                    <div class="food-card">
+                        <div class="food-info">
+                            <h4>Mutton Biryani</h4>
+                            <p class="price">₹350</p>
+                            <p class="desc">Rich, flavorful rice with tender mutton pieces.</p>
+                        </div>
+                        <button class="add-to-cart" data-id="4" data-name="Mutton Biryani" data-price="350">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category">
+                <h3>Fast Foods</h3>
+                <div class="items-grid">
+                    <div class="food-card">
+                        <div class="food-info">
+                            <h4>Veg Hakka Noodles</h4>
+                            <p class="price">₹120</p>
+                            <p class="desc">Wok-tossed noodles with fresh vegetables.</p>
+                        </div>
+                        <button class="add-to-cart" data-id="5" data-name="Veg Hakka Noodles" data-price="120">Add to Cart</button>
+                    </div>
+                    <div class="food-card">
+                        <div class="food-info">
+                            <h4>Chicken 65</h4>
+                            <p class="price">₹180</p>
+                            <p class="desc">Spicy, deep-fried chicken starter.</p>
+                        </div>
+                        <button class="add-to-cart" data-id="6" data-name="Chicken 65" data-price="180">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button id="close-cart" class="close-btn">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be injected here -->
+            </div>
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total:</span>
+                    <span id="cart-total">₹0</span>
+                </div>
+                <button id="order-btn" class="order-btn" disabled>Order Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content">
+            <h2>🎉 Order Placed!</h2>
+            <p>Your delicious food is being prepared. Thank you for choosing Roohi Stalls!</p>
+            <button id="close-modal" class="btn-primary">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
